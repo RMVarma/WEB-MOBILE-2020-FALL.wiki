@@ -4,7 +4,8 @@ Name: Madhu Varma Rudraraju
 Things I did in this icp:
 
 1.Installed the webstrom 
-https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP1/Documentation/webstrom1.PNG
+
+![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP1/Documentation/webstrom1.PNG)
 2.created a repository in the github and clone it into the local machine
 https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP1/Documentation/resporatory.PNG
 https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP1/Documentation/cloning%20repository.PNG
