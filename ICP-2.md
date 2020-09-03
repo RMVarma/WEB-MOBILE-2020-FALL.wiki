@@ -39,7 +39,7 @@ below screen shot shows the video of srh official theme song.
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP2/Documentation/Index%20page4.PNG)
 
 below is code for recently opened tabs with google search bar above.
-![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP2/Documentation/notifications%20code.PNG)
+![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP2/Documentation/notificaations%20code.PNG)
 
 Screenshot is for frontend display of recently opened tabs.
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP2/Documentation/Notifications%20page.PNG)
