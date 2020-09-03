@@ -1,6 +1,6 @@
 NAME: Madhu Varma Rudraraju
 
-Web and mobile programming ICP2
+things I did in ICP2:
 
 Building a website and opening recently used tabs using html.
 
