@@ -8,7 +8,7 @@ PROCEDURE:
 
 1.created a webpage for rock paper and scissors game using java script.
 
-2.created a webpage which is responsible.
+2.created a webpage which is responsive of all sizes.
 
 Created a webpage for rock paper and scissors. below is the code of screenshot for the same.
 
@@ -44,10 +44,10 @@ Below screenshot of 3 same size images with github links below.
 below is front end display of tab size display of web page.
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP3/Documentation/rwd3.PNG)
 
-below is screenshot of phone size display
+below is screenshot of phone size display.
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP3/Documentation/rwd4.PNG)
 
-below is code for casio.
+below is code for calculator.
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP3/Documentation/casiocode.PNG)
 
 below is code for calculator styles.
