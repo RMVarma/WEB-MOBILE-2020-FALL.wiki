@@ -1,9 +1,11 @@
 # NAME: Madhu Varma Rudraraju
 
 Things I did in ICP:
+
 Image hovering and creating an app to call GITHUB API.
 
-Procedure: 
+Procedure:
+ 
 1.Created a webpage so that when the user mouse hovers on the image, it changes the background of the empty frame with relevant images and text. 
 
 2.Created an app which makes the call to the GitHub API.
