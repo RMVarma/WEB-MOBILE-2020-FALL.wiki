@@ -11,8 +11,6 @@ Below are the screenshots for the html code for the search for recipes and resta
 
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/tree/master/ICP6/Documentation/searchhtml1.JPG)
 
-
-
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/tree/master/ICP6/Documentation/searchhtml2.JPG)
 
 
@@ -40,5 +38,5 @@ Below is the screenshot after changing the countdown event.
 
 Below is the screenshot while adding the task.
 
-![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/tree/master/ICP6/Documentation/op4.JPG)
+![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/tree/master/ICP6/Documentationop4.JPG)
 
