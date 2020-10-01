@@ -8,7 +8,7 @@ Things I did in ICP:
 
 
 Below are the screenshots for the html code for the search for recipes and restaurants part.
-
+![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/tree/master/ICP6/Documentation/searchhtml1.JPG)
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/tree/master/ICP6/Documentation/searchhtml1.JPG)
 
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/tree/master/ICP6/Documentation/searchhtml2.JPG)
