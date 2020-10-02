@@ -28,15 +28,15 @@ Below is the output of the application after compiling.
 
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP6/Documentation/op1.JPG)
 
-Below is the screenshot while changing the event.
+Below is the screenshot while searching for recipes and restaurants.
 
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP6/Documentation/op2.JPG)
 
-Below is the screenshot after changing the countdown event.
+Below is the screenshot after searching for recipes and restaurants.
 
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP6/Documentation/op3.JPG)
 
-Below is the screenshot while adding the task.
+Below is the screenshot with contact.
 
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP6/Documentation/op4.JPG))
 
