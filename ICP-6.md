@@ -9,20 +9,15 @@ Things I did in ICP:
 
 Below are the screenshots for the html code for the search for recipes and restaurants part.
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/tree/master/ICP6/Documentation/searchhtml1.JPG)
-![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/tree/master/ICP6/Documentation/searchhtml1.JPG)
-
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/tree/master/ICP6/Documentation/searchhtml2.JPG)
 
-
 Below are the screenshots for the type script of the search for recipes and restaurants part.
-
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/tree/master/ICP6/Documentation/search1.JPG)
-
-![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/tree/master/ICP6/Documentation/search2.JPG)
+![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/tree/master/ICP6/Documentation/searcH2.JPG)
 
 Below is the screenshot for the routing of application.
-
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/tree/master/ICP6/Documentation/routing.JPG)
+
 
 Below is the output of the application after compiling.
 
