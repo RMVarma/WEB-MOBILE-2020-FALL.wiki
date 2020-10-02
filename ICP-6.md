@@ -8,30 +8,35 @@ Things I did in ICP:
 
 
 Below are the screenshots for the html code for the search for recipes and restaurants part.
+
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP6/Documentation/searchhtml1.JPG)
+
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP6/Documentation/searchhtml2.JPG)
 
+
 Below are the screenshots for the type script of the search for recipes and restaurants part.
-![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/tree/master/ICP6/Documentation/search1.JPG)
-![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/tree/master/ICP6/Documentation/searcH2.JPG)
+
+![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP6/Documentation/search1.JPG)
+
+![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP6/Documentation/search2.JPG)
 
 Below is the screenshot for the routing of application.
-![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/tree/master/ICP6/Documentation/routing.JPG)
 
+![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP6/Documentation/routing.JPG)
 
 Below is the output of the application after compiling.
 
-![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/tree/master/ICP6/Documentation/op1.JPG)
+![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP6/Documentation/op1.JPG)
 
 Below is the screenshot while changing the event.
 
-![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/tree/master/ICP6/Documentation/op2.JPG)
+![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP6/Documentation/op2.JPG)
 
 Below is the screenshot after changing the countdown event.
 
-![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/tree/master/ICP6/Documentation/op3.JPG)
+![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP6/Documentation/op3.JPG)
 
 Below is the screenshot while adding the task.
 
-![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/tree/master/ICP6/Documentationop4.JPG)
+![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP6/Documentation/op4.JPG))
 
