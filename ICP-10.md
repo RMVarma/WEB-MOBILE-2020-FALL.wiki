@@ -27,7 +27,6 @@ Added the internet permissions.
 
 Output:
 Displaying the Earth Quake data near location.
-
-https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP10/Documentation/5.JPG
-https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP10/Documentation/6.JPG
+![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP10/Documentation/5.JPG)
+![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP10/Documentation/6.JPG)
 
