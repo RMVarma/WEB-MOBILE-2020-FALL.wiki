@@ -15,9 +15,12 @@ Things I did in ICP 11:
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP11/Documentation/4.JPG)
 
 
-Below are the outputs
+Below are the outputs:
+
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP11/Documentation/5.JPG)
+
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP11/Documentation/6.JPG)
 
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP11/Documentation/7.JPG)
+
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP11/Documentation/8.JPG)
