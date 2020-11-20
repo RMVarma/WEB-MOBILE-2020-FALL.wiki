@@ -1,6 +1,6 @@
 NAME: Madhu Varma Rudraraju
 
-things I did in ICP 10:
+things I did in ICP 12:
 Creating firebase and SQ lite database apps which can do all CRUD operations.
 1.an update method for updating employee details in sq lite data base.
 
