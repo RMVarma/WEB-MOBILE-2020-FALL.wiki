@@ -32,11 +32,11 @@ Code:
 
 Automatically Should say "Hello" when opened App.
 
-
+![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP13/Documentation/1.JPG)
 
 Response Based on Name and Saving name into editor object. And User input - I am not feeling good. What should I do?
 
-
+![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP13/Documentation/2.JPG)
 
 Question:
 
@@ -45,10 +45,10 @@ What time is it?
 What medicines should I take?
 
 Thank you, my Medical Assistant
-
+![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP13/Documentation/3.JPG)
 
 
 Outputs:
-
-
+![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP13/Documentation/4.JPG)
+![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP13/Documentation/5.JPG)
 
