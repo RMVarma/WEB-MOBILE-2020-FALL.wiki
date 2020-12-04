@@ -49,6 +49,7 @@ Thank you, my Medical Assistant
 
 
 Outputs:
+
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP13/Documentation/4.JPG)
 ![](https://github.com/RMVarma/WEB-MOBILE-2020-FALL/blob/master/ICP13/Documentation/5.JPG)
 
