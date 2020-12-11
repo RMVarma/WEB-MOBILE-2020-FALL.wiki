@@ -6,7 +6,7 @@ Add calendar view to one of the Activities in existing projects
 Display current date, and when the user clicks on any date
 Create a calendar event
 Generate signed APK for the source code
-Approach:
+
 Source Code:
 Adding the calendar view:
 
